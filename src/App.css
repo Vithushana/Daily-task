@@ -1,0 +1,163 @@
+.app-shell { min-height: 100vh; display: grid; grid-template-columns: 224px minmax(0, 1fr); background: #f7f8f5; color: #17231d; }
+.sidebar { position: sticky; top: 0; height: 100vh; box-sizing: border-box; display: flex; flex-direction: column; padding: 30px 18px 24px; background: #fff; border-right: 1px solid #edf0ec; }
+.brand { display: flex; align-items: center; gap: 11px; height: 42px; padding: 0 10px; border: 0; background: transparent; color: #1c2a21; font: 700 16px/1 Georgia, serif; }
+.brand-mark { width: 29px; height: 29px; display: grid; place-items: center; border-radius: 50%; background: #cdddbc; }
+.brand-mark span { width: 13px; height: 13px; border: 2px solid #60785b; border-radius: 50% 50% 48% 10%; transform: rotate(-45deg); }
+.sidebar nav { display: flex; flex-direction: column; gap: 7px; margin-top: 44px; }
+.nav-item { height: 48px; display: flex; align-items: center; gap: 13px; width: 100%; border: 0; border-radius: 10px; padding: 0 14px; background: transparent; color: #7b847e; font-size: 14px; font-weight: 650; cursor: pointer; }
+.nav-item svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.nav-item.active { background: #edf2e8; color: #4e6650; }
+.nav-item.settings { margin-top: auto; }
+main { min-width: 0; }
+.topbar { height: 112px; display: flex; align-items: center; justify-content: space-between; padding: 0 44px; border-bottom: 1px solid #edf0ec; background: rgba(255,255,255,.72); }
+.eyebrow { margin: 0 0 8px; color: #9aa39d; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; }
+.topbar h1 { margin: 0; font: 500 30px/1.1 Georgia, serif; color: #213028; }
+.header-actions { display: flex; align-items: center; gap: 14px; }
+.icon-button, .avatar { border: 0; cursor: pointer; }
+.icon-button { position: relative; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: #738078; box-shadow: 0 4px 18px rgba(44,67,52,.06); }
+.icon-button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.notification-dot { position: absolute; top: 8px; right: 9px; width: 6px; height: 6px; border: 2px solid #fff; border-radius: 50%; background: #dca28e; }
+.avatar { width: 42px; height: 42px; border-radius: 50%; background: #9caa91; color: #fff; font: 700 15px Georgia, serif; }
+.dashboard { display: grid; grid-template-columns: minmax(500px, 1fr) 280px; gap: 26px; max-width: 1180px; margin: 0 auto; padding: 34px 44px 50px; }
+.main-column { min-width: 0; }
+.progress-card { height: 156px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; padding: 22px 32px 22px 34px; border-radius: 18px; background: #eaf0e4; }
+.progress-copy p { margin: 0 0 10px; color: #7d887f; font-size: 13px; }
+.progress-copy strong { font: 500 23px Georgia, serif; color: #26372c; }
+.progress-ring { --progress: 180deg; width: 112px; height: 112px; display: grid; place-items: center; border-radius: 50%; background: conic-gradient(#7c9673 var(--progress), rgba(255,255,255,.65) 0); }
+.progress-ring > div { width: 86px; height: 86px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; background: #edf3e8; }
+.progress-ring strong { font: 700 22px Georgia, serif; color: #536a50; }
+.progress-ring span { margin-top: 2px; color: #95a094; font-size: 9px; }
+.habits-section { margin-top: 30px; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.section-heading h2, .card-heading h2 { margin: 0; font: 500 20px Georgia, serif; }
+.add-button { height: 38px; display: flex; align-items: center; gap: 7px; border: 1px solid #dde4da; border-radius: 9px; padding: 0 12px; background: #fff; color: #657866; font-size: 12px; font-weight: 700; cursor: pointer; }
+.add-button svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; }
+.habit-list { display: flex; flex-direction: column; gap: 9px; }
+.habit-row { width: 100%; min-height: 76px; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; border: 1px solid #edf0ec; border-radius: 12px; padding: 0 10px 0 13px; background: #fff; color: #26342c; box-shadow: 0 3px 14px rgba(50,70,55,.025); }
+.habit-toggle { width: 100%; min-width: 0; height: 74px; display: grid; grid-template-columns: 48px minmax(0, 1fr) auto 24px; align-items: center; gap: 13px; border: 0; padding: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; }
+.habit-actions { display: flex; align-items: center; gap: 2px; }
+.subtle-icon { width: 34px; height: 34px; display: grid; place-items: center; border: 0; border-radius: 8px; background: transparent; color: #89968c; cursor: pointer; }
+.subtle-icon:hover { background: #f0f3ee; color: #506750; }
+.subtle-icon svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.delete-icon:hover { background: #fbefed; color: #a45e50; }
+.habit-row.completed { background: #fdfefd; }
+.habit-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 10px; }
+.habit-icon svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.habit-icon.peach { background: #f6e5d9; color: #ad8068; }
+.habit-icon.blue { background: #dfeaf0; color: #6d8d9a; }
+.habit-icon.lilac { background: #ebe5f1; color: #867399; }
+.habit-icon.mint { background: #dfeadf; color: #71876e; }
+.habit-copy { display: flex; flex-direction: column; gap: 3px; }
+.habit-copy strong { font-size: 14px; }
+.habit-copy small { color: #a0a7a2; font-size: 11px; }
+.habit-row.completed .habit-copy strong { color: #9ba49e; text-decoration: line-through; }
+.streak { color: #9da69f; font-size: 11px; }
+.checkmark { width: 22px; height: 22px; display: grid; place-items: center; border: 1.5px solid #dde4dd; border-radius: 50%; color: #fff; font-size: 12px; }
+.habit-row.completed .checkmark { border-color: #859a7e; background: #859a7e; }
+.insights-column { display: flex; flex-direction: column; gap: 18px; }
+.week-card { height: 254px; box-sizing: border-box; border: 1px solid #edf0ec; border-radius: 16px; padding: 20px 20px 16px; background: #fff; }
+.card-heading { display: flex; align-items: center; justify-content: space-between; }
+.card-heading span { color: #abb2ad; font-size: 10px; }
+.week-chart { height: 180px; display: flex; align-items: flex-end; gap: 10px; padding-top: 20px; }
+.bar-wrap { height: 150px; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 8px; color: #adb4af; font-size: 9px; }
+.bar { width: 100%; max-width: 22px; min-height: 18px; border-radius: 5px 5px 2px 2px; background: #dfe6dc; }
+.bar.selected { background: #82977b; }
+.quote-card { position: relative; min-height: 112px; box-sizing: border-box; border-radius: 16px; padding: 22px 26px 20px 46px; background: #f1e9df; color: #6d655b; }
+.quote-mark { position: absolute; top: 10px; left: 20px; color: #b8a790; font: 42px Georgia, serif; }
+.quote-card p { margin: 12px 0 0; font: italic 15px/1.55 Georgia, serif; }
+.modal-backdrop { position: fixed; z-index: 20; inset: 0; display: grid; place-items: center; background: rgba(38,49,42,.28); backdrop-filter: blur(3px); }
+.habit-modal { width: min(420px, calc(100vw - 40px)); box-sizing: border-box; display: flex; flex-direction: column; border-radius: 16px; padding: 24px; background: #fff; box-shadow: 0 24px 60px rgba(38,49,42,.18); }
+.modal-heading { display: flex; align-items: center; justify-content: space-between; }
+.modal-heading h2 { margin: 0; font: 500 22px Georgia, serif; }
+.modal-heading button { border: 0; background: transparent; color: #8b948e; font-size: 24px; cursor: pointer; }
+.habit-modal label { margin: 22px 0 8px; color: #667269; font-size: 12px; font-weight: 700; }
+.habit-modal input { height: 48px; box-sizing: border-box; border: 1px solid #dde4dc; border-radius: 9px; padding: 0 13px; outline: none; color: #26342c; }
+.habit-modal input:focus { border-color: #859a7e; box-shadow: 0 0 0 3px #edf2e8; }
+.submit-button { height: 46px; margin-top: 14px; border: 0; border-radius: 9px; background: #71866b; color: #fff; font-weight: 750; cursor: pointer; }
+.submit-button:disabled { opacity: .65; cursor: wait; }
+.page-content { max-width: 1268px; margin: 0 auto; padding: 0 0 44px; }
+.error-banner { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 20px 44px 0; border: 1px solid #f0d0c8; border-radius: 10px; padding: 11px 14px; background: #fff3f0; color: #8d4e42; font-size: 13px; }
+.error-banner button { display: grid; place-items: center; border: 0; background: transparent; color: inherit; cursor: pointer; }
+.error-banner svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+.loading-state, .empty-state { padding: 24px; color: #8b958e; text-align: center; font-size: 14px; }
+.content-card { margin: 34px 44px 0; border: 1px solid #edf0ec; border-radius: 16px; padding: 26px; background: #fff; }
+.content-card > h2, .content-card .section-heading h2 { margin: 0; font: 500 24px Georgia, serif; }
+.content-card > .eyebrow { margin-bottom: 8px; }
+.content-card .habit-list { margin-top: 20px; }
+.view-description { margin: 10px 0 20px; color: #849087; font-size: 14px; }
+.progress-week { height: 275px; margin-top: 22px; background: #fcfdfb; }
+.progress-week .week-chart { height: 205px; }
+.week-chart .bar-wrap strong { color: #9da69f; font-size: 9px; font-weight: 600; }
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+.stat-card { display: flex; flex-direction: column; gap: 9px; border-radius: 12px; padding: 18px; background: #f5f7f3; }
+.stat-card span { color: #849087; font-size: 12px; }
+.stat-card strong { color: #536a50; font: 500 23px Georgia, serif; }
+.month-controls { display: flex; gap: 5px; }
+.calendar-card { max-width: 820px; }
+.calendar-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; margin-top: 24px; }
+.calendar-weekday { padding: 8px 0; color: #98a29a; text-align: center; font-size: 11px; font-weight: 700; }
+.calendar-blank { min-height: 65px; }
+.calendar-day { min-height: 65px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border: 1px solid #edf0ec; border-radius: 9px; background: #fff; color: #536057; cursor: pointer; }
+.calendar-day:hover { border-color: #9cad94; background: #f7faf4; }
+.calendar-day.selected { border-color: #82977b; background: #edf2e8; color: #465e46; font-weight: 700; }
+.calendar-day small { color: #82977b; font-size: 9px; }
+.calendar-hint { margin: 17px 0 0; color: #9aa39d; font-size: 12px; }
+.settings-card { max-width: 660px; }
+.settings-form { max-width: 440px; display: flex; flex-direction: column; margin-top: 24px; }
+.settings-form > label { margin: 0 0 8px; color: #667269; font-size: 12px; font-weight: 700; }
+.settings-form > input { height: 46px; border: 1px solid #dde4dc; border-radius: 9px; padding: 0 12px; outline: none; color: #26342c; }
+.settings-form > input:focus { border-color: #859a7e; box-shadow: 0 0 0 3px #edf2e8; }
+.reminder-setting { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 22px 0; border: 1px solid #edf0ec; border-radius: 10px; padding: 14px; }
+.reminder-setting > div { display: flex; flex-direction: column; gap: 4px; }
+.reminder-setting strong { color: #46544a; font-size: 13px; }
+.reminder-setting small { color: #98a29a; font-size: 11px; }
+.reminder-setting input { width: 18px; height: 18px; accent-color: #71866b; }
+.settings-form > input[type="time"] { max-width: 180px; }
+.toast { position: fixed; z-index: 30; right: 24px; bottom: 24px; border-radius: 10px; padding: 13px 18px; background: #354c3b; color: #fff; box-shadow: 0 12px 30px rgba(38,49,42,.2); font-size: 13px; }
+.notification-dot.enabled { background: #82977b; }
+@media (max-width: 980px) {
+  .app-shell { grid-template-columns: 76px minmax(0, 1fr); }
+  .sidebar { align-items: center; padding-inline: 10px; }
+  .brand { padding: 0; }
+  .brand > span:last-child, .nav-item span { display: none; }
+  .nav-item { justify-content: center; width: 48px; padding: 0; }
+  .sidebar nav { align-items: center; }
+  .dashboard { grid-template-columns: minmax(420px, 1fr) 240px; padding-inline: 24px; }
+  .topbar { padding-inline: 24px; }
+}
+@media (max-width: 760px) {
+  .app-shell { display: block; padding-bottom: 70px; }
+  .sidebar { position: fixed; z-index: 10; top: auto; bottom: 0; width: 100%; height: 70px; display: block; padding: 8px 12px; border-top: 1px solid #edf0ec; border-right: 0; }
+  .brand, .nav-item.settings { display: none; }
+  .sidebar nav { height: 54px; display: grid !important; grid-template-columns: repeat(4, 1fr); align-items: center; margin: 0; }
+  .nav-item { width: 100%; height: 54px; }
+  .nav-item span { display: block; font-size: 10px; }
+  .nav-item { flex-direction: column; gap: 3px; }
+  .topbar { height: 94px; padding: 0 18px; }
+  .topbar h1 { font-size: 24px; }
+  .eyebrow { margin-bottom: 6px; }
+  .dashboard { display: block; padding: 18px 16px 28px; }
+  .progress-card { height: 132px; padding: 18px 20px; }
+  .progress-ring { width: 96px; height: 96px; }
+  .progress-ring > div { width: 73px; height: 73px; }
+  .insights-column { margin-top: 18px; }
+  .week-card { height: 230px; }
+  .habit-row { gap: 3px; padding-left: 9px; }
+  .habit-toggle { grid-template-columns: 42px minmax(0, 1fr) 22px; gap: 9px; }
+  .habit-toggle .habit-icon { width: 42px; height: 42px; }
+  .streak { display: none; }
+  .habit-actions { gap: 0; }
+  .subtle-icon { width: 29px; height: 32px; }
+  .page-content { padding-bottom: 20px; }
+  .content-card { margin: 18px 16px 0; padding: 19px 15px; }
+  .content-card > .section-heading { align-items: flex-start; gap: 10px; }
+  .content-card .section-heading h2 { font-size: 20px; }
+  .content-card .add-button { flex-shrink: 0; padding-inline: 8px; }
+  .stat-grid { grid-template-columns: 1fr; }
+  .calendar-grid { gap: 3px; }
+  .calendar-day, .calendar-blank { min-height: 47px; }
+  .calendar-weekday { font-size: 9px; }
+  .calendar-day small { font-size: 8px; }
+  .error-banner { margin: 14px 16px 0; }
+  .toast { right: 12px; bottom: 82px; left: 12px; text-align: center; }
+}
